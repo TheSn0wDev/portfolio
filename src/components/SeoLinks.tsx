@@ -15,7 +15,7 @@ export function SeoLinks() {
   const en = locale === 'en'
   return <section className={styles.hub} id="genai">
     <h2>{en ? 'RAG & autonomous AI agents' : 'RAG & agents IA autonomes'}</h2>
-    <p>{en ? 'Explore my personal GenAI projects, their architecture and the long-term engagement I am looking for.' : 'Découvrez mes projets personnels GenAI, leurs choix d’architecture et la mission longue que je recherche.'}</p>
+    <p>{en ? 'Explore my personal GenAI projects, their architecture and the short engagements I am available for.' : 'Découvrez mes projets personnels GenAI, leurs choix d’architecture et les missions courtes que je recherche.'}</p>
     <nav aria-label={en ? 'GenAI projects and engagement' : 'Projets et mission GenAI'}>{links.map(link => <Link key={link.slug} href={`/${locale}/${link.slug}`}><strong>{en ? link.en : link.fr}</strong><span>{en ? link.descriptionEn : link.descriptionFr}</span></Link>)}</nav>
   </section>
 }

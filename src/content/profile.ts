@@ -5,7 +5,7 @@ export type TextSegment = {
 
 export const accent = '#2563EB'
 
-export const heroChips = ['Île-de-France', 'Mission longue', 'Portage salarial']
+export const heroChips = ['Île-de-France', 'Mission courte', 'Portage salarial']
 
 export const name = {
   line1: 'CLÉMENT',
@@ -22,7 +22,7 @@ export const pitch: TextSegment[] = [
   { text: ', sur la Combat Digital Platform. Mes projets personnels portent sur les assistants documentaires RAG et les agents IA autonomes : orchestration, utilisation d’outils et exécution d’actions avec permissions, budgets et validations.' },
 ]
 
-export const availability = 'Disponible début 2027'
+export const availability = 'Disponible pour missions courtes'
 
 export const currentRole = {
   label: 'Actuellement',
@@ -60,6 +60,6 @@ export const footerCopyright = '© 2026 Clément Ozor | Software Engineer Backen
 
 // Shared by every contact surface; keep engagement terms in one place.
 export const engagementSummary = {
-  fr: 'Mission backend ou GenAI de six mois minimum via portage salarial. Disponible début 2027 : présentiel en Île-de-France, hybride ou télétravail intégral.',
-  en: 'Backend or GenAI engagement of at least six months through a French umbrella company (portage salarial). Available early 2027: on-site in Île-de-France, hybrid or fully remote.',
+  fr: 'Disponible pour des missions courtes en backend ou GenAI via portage salarial. Contactez-moi pour en discuter. Présentiel en Île-de-France, hybride ou télétravail intégral.',
+  en: 'Available for short backend or GenAI engagements through a French umbrella company (portage salarial). Get in touch to discuss your project. On-site in Île-de-France, hybrid or fully remote.',
 }

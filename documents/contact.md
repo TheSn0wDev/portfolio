@@ -8,5 +8,5 @@
 - GitHub : https://github.com/TheSn0wDev.
 - Portfolio : https://thesn0wdev.github.io/portfolio/.
 - Zone de mission recherchée : Île-de-France pour le présentiel ; télétravail intégral possible.
-- Disponibilité : début 2027, date précise à discuter.
-- Format recherché : mission longue (minimum 6 mois) en développement backend et/ou en IA générative, via portage salarial. Modalités : présentiel, hybride ou télétravail intégral, selon l’organisation de l’équipe.
+- Disponibilité : disponible pour missions courtes ; contacter Clément pour en discuter.
+- Format recherché : mission courte en développement backend et/ou en IA générative, via portage salarial. Modalités : présentiel, hybride ou télétravail intégral, selon l’organisation de l’équipe.

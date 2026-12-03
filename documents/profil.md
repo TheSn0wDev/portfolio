@@ -10,7 +10,7 @@ Clément développe également LevelPilot avec un collègue chargé du frontend.
 
 ## Mission recherchée
 
-Clément recherche une mission longue en développement backend et/ou en IA générative (minimum 6 mois), via portage salarial, à partir de début 2027 ; la date précise est à discuter. Il souhaite contribuer à un produit qui peut déjà utiliser l’IA ou souhaiter l’intégrer, selon les besoins de l’équipe. Il est ouvert au présentiel en Île-de-France, au travail hybride et au télétravail intégral.
+Clément est disponible pour discuter de missions courtes en développement backend et/ou en IA générative, via portage salarial. Il souhaite contribuer à un produit qui peut déjà utiliser l’IA ou souhaiter l’intégrer, selon les besoins de l’équipe. Il est ouvert au présentiel en Île-de-France, au travail hybride et au télétravail intégral.
 
 ## Centres d'intérêt
 
