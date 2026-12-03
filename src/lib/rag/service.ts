@@ -4,7 +4,7 @@ import { getDocumentIndex } from './index'
 import { abstention, answerInstructions, PROMPT_VERSION, context, digest, finalize, indexVersion, retrieve, tokens, truncate, type ChatInput, type Answer } from './core'
 import { readCache, reserveGeneration, ServiceError, writeCache } from './storage'
 
-export async function answerQuestion(input: ChatInput, signal: AbortSignal, emit?: (delta: string) => void): Promise<Answer & { cached: boolean }> {
+export async function answerQuestion(input: ChatInput, signal: AbortSignal, emit?: (delta: string) => void, setStage?: (stage: string) => void): Promise<Answer & { cached: boolean }> {
   const started = Date.now()
   const index = getDocumentIndex()
   const version = indexVersion(index)
@@ -24,13 +24,16 @@ export async function answerQuestion(input: ChatInput, signal: AbortSignal, emit
   if (!index.chunks.length) return { answer: abstention(input.locale), sources: [], indexVersion: version, cached: false }
   if (!process.env.OPENAI_API_KEY) throw new ServiceError(503, 'Service OpenAI non configuré.')
   // Reservation before any paid API call; failures still consume one slot.
+  setStage?.('generation_quota')
   await reserveGeneration()
   const client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY, maxRetries: 1, timeout: 20_000 })
   const previousQuestion = input.history.filter(m => m.role === 'user').at(-1)?.content
   const query = tokens(input.question) < 24 && previousQuestion ? truncate(previousQuestion, 100) + '\n' + input.question : input.question
+  setStage?.('embedding')
   const embedded = await client.embeddings.create({ model: index.model, dimensions: index.dimensions, input: query }, { signal })
   const embedding = embedded.data[0]?.embedding
   if (!embedding || embedding.length !== index.dimensions || !embedding.every(Number.isFinite)) throw new ServiceError(502, 'Recherche temporairement indisponible.')
+  setStage?.('retrieval')
   const passages = retrieve(index, query, embedding, minimum)
   if (!passages.length) {
     const result = { answer: abstention(input.locale), sources: [], indexVersion: version }
@@ -48,6 +51,7 @@ export async function answerQuestion(input: ChatInput, signal: AbortSignal, emit
   }
   let text = ''
   let usage: { input_tokens: number; output_tokens: number } | undefined
+  setStage?.('generation')
   if (emit) {
     const stream = await client.responses.create({ ...request, stream: true }, { signal })
     let completed = false

@@ -170,6 +170,18 @@ test('provider failure becomes a sanitized JSON error', async () => {
   assert.equal(response.status, 503)
   assert.ok(!(await response.text()).includes('sensitive'))
 })
+test('unexpected errors log the failing stage without provider details', async () => {
+  const originalError = console.error
+  const logs: string[] = []
+  console.error = (...args) => { logs.push(args.join(' ')) }
+  try {
+    globalThis.fetch = (async () => { throw new TypeError('secret provider detail') }) as typeof fetch
+    const response = await POST(request({ question: 'Bonjour' }))
+    assert.equal(response.status, 503)
+    assert.deepEqual(JSON.parse(logs[0]), { event: 'rag_error', stage: 'embedding', type: 'Error' })
+    assert.ok(!logs.join().includes('secret'))
+  } finally { console.error = originalError }
+})
 test('incomplete SSE response has an error event and no done event', async () => {
   const calls = mockOpenAI()
   const embeddingFetch = globalThis.fetch

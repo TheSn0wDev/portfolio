@@ -26,14 +26,15 @@ async function readBody(request: Request) {
   try { return JSON.parse(Buffer.concat(chunks).toString('utf8')) as unknown }
   catch { throw new ServiceError(400, 'Corps JSON invalide.') }
 }
-function publicError(error: unknown) {
+function publicError(error: unknown, stage: string) {
   if (error instanceof ServiceError) return error
   // Never log provider errors that might contain request data or secrets.
-  console.error(JSON.stringify({ event: 'rag_error', type: error instanceof Error ? error.name : 'unknown' }))
+  const type = error instanceof TypeError ? 'TypeError' : error instanceof Error ? 'Error' : 'unknown'
+  console.error(JSON.stringify({ event: 'rag_error', stage, type, status: typeof error === 'object' && error !== null && 'status' in error && typeof error.status === 'number' ? error.status : undefined }))
   return new ServiceError(503, 'Le chat est temporairement indisponible.')
 }
-function errorMessage(error: unknown, locale: Locale) {
-  const message = publicError(error).message
+function errorMessage(error: unknown, locale: Locale, stage: string) {
+  const message = publicError(error, stage).message
   const localized = translate(message, locale)
   return locale === 'en' && localized === message
     ? 'The chat could not process your request. Please try again shortly.'
@@ -41,6 +42,7 @@ function errorMessage(error: unknown, locale: Locale) {
 }
 export async function POST(request: Request) {
   let locale: Locale = 'fr'
+  let stage = 'request'
   try {
     const origin = request.headers.get('origin')
     if (origin && origin !== new URL(request.url).origin) throw new ServiceError(403, 'Origine non autorisée.')
@@ -52,27 +54,30 @@ export async function POST(request: Request) {
       input = parseInput(body)
     }
     catch (error) { if (error instanceof ServiceError) throw error; throw new ServiceError(400, error instanceof Error ? error.message : 'Requête invalide.') }
+    stage = 'bot_verification'
     const verification = await checkBotId({ advancedOptions: { checkLevel: 'basic' } })
     if (verification.isBot) throw new ServiceError(403, 'Accès refusé : requête automatisée détectée.')
+    stage = 'rate_limit'
     await rateLimit(request)
+    stage = 'answer_setup'
     const cancellation = new AbortController()
     const signal = AbortSignal.any([request.signal, cancellation.signal, AbortSignal.timeout(45_000)])
-    if (!input.stream) return Response.json(await answerQuestion(input, signal), { headers })
+    if (!input.stream) return Response.json(await answerQuestion(input, signal, undefined, value => { stage = value }), { headers })
     const encoder = new TextEncoder()
     const stream = new ReadableStream<Uint8Array>({
       async start(controller) {
         const send = (event: string, data: unknown) => { if (!cancellation.signal.aborted) controller.enqueue(encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`)) }
         try {
-          const result = await answerQuestion(input, signal, delta => send('delta', { text: delta }))
+          const result = await answerQuestion(input, signal, delta => send('delta', { text: delta }), value => { stage = value })
           send('done', result)
-        } catch (error) { send('error', { error: errorMessage(error, locale) }) }
+        } catch (error) { send('error', { error: errorMessage(error, locale, stage) }) }
         finally { if (!cancellation.signal.aborted) controller.close() }
       },
       cancel() { cancellation.abort() },
     })
     return new Response(stream, { headers: { ...headers, 'Content-Type': 'text/event-stream; charset=utf-8', 'X-Accel-Buffering': 'no' } })
   } catch (error) {
-    const failure = publicError(error)
-    return Response.json({ error: errorMessage(failure, locale) }, { status: failure.status, headers: { ...headers, ...(failure.retryAfter ? { 'Retry-After': String(failure.retryAfter) } : {}) } })
+    const failure = publicError(error, stage)
+    return Response.json({ error: errorMessage(failure, locale, stage) }, { status: failure.status, headers: { ...headers, ...(failure.retryAfter ? { 'Retry-After': String(failure.retryAfter) } : {}) } })
   }
 }
