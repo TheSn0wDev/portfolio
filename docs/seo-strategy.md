@@ -2,7 +2,7 @@
 
 ## Positionnement
 
-Développeur backend et IA générative, avec un accent sur les agents IA autonomes et le RAG. L'expérience professionnelle chez Thales et les projets personnels GenAI sont distingués. Objectif : recevoir des contacts pertinents pour une mission longue backend et/ou GenAI, via portage salarial, début 2027, en présentiel en Île-de-France, en hybride ou entièrement à distance.
+Développeur backend et IA générative, avec un accent sur les agents IA autonomes et le RAG. L'expérience professionnelle chez Thales et les projets personnels GenAI sont distingués. Objectif : recevoir des contacts pertinents pour un poste permanent backend, full stack ou GenAI à Québec, Canada.
 
 ## Pages et intentions
 
@@ -11,7 +11,7 @@ Développeur backend et IA générative, avec un accent sur les agents IA autono
 | Accueil | Clément Ozor, développeur backend et IA générative | src/content/profile.ts |
 | /personal-rag | Développement RAG Python, assistant documentaire sourcé | documents/projets/personal-rag.md |
 | /agents-ia-autonomes | Orchestration d'agents autonomes, workflows backend | documents/projets/levelpilot.md |
-| /mission-genai | Backend / GenAI Engineer, Île-de-France ou à distance, modalités et contact | documents/profil.md |
+| /mission-genai | Backend / Full Stack / GenAI Engineer, Québec, Canada, modalités et contact | documents/profil.md |
 
 Chaque page dispose d'un contenu et d'un objectif distincts. Les traductions partagent le même slug. Ne pas créer de variantes par ville ou technologie sans une réalisation spécifique. Le contenu bilingue est centralisé dans src/content/seo-pages.ts. Les liens depuis l'accueil et entre les pages évitent les pages isolées.
 

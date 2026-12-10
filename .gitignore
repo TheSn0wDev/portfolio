@@ -17,3 +17,7 @@ data/generated/
 .env*
 
 !.env.example
+
+# Local browser captures and generated output
+.playwright-cli/
+output/

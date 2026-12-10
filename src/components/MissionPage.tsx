@@ -233,7 +233,7 @@ function MissionTicket({ page, motionEnabled, en }: { page: SeoPage; motionEnabl
       <div ref={topRef} className={kit.ticketTop} style={{ clipPath: tearClip(tear.progress, tear.dir, 'bottom') }}>
         <div className={kit.ticketHead}>
           <Orb size="sm" />
-          <span className={kit.ticketKind}>{en ? 'Engagement sought' : 'Mission recherchée'}</span>
+          <span className={kit.ticketKind}>{en ? 'Position sought' : 'Poste recherché'}</span>
           <span className={kit.ticketOpen}><span className={styles.pulse} />{en ? 'Open' : 'Ouvert'}</span>
         </div>
         {role && <p className={`${styles.disp} ${kit.ticketRole}`}>{role.value}</p>}

@@ -115,7 +115,7 @@ export function ProjectSeoPage({ page, related }: ProjectSeoPageProps) {
                   {repo && <a className={`${styles.btn} ${styles.btnP}`} href={repo.href} target="_blank" rel="noopener noreferrer">
                     {en ? 'View on GitHub' : 'Voir sur GitHub'} <ArrowRightIcon className={styles.arr} />
                   </a>}
-                  <a className={`${styles.btn} ${styles.btnG}`} href="#contact">{en ? 'Discuss a GenAI engagement' : 'Discuter d’une mission GenAI'}</a>
+                  <a className={`${styles.btn} ${styles.btnG}`} href="#contact">{en ? 'Discuss a GenAI position' : 'Discuter d’un poste GenAI'}</a>
                 </div>
                 <StatusCard text={page.status} />
               </div>

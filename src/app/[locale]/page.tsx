@@ -9,10 +9,10 @@ export async function generateMetadata({ params }: Props) {
   const { locale } = await params
   if (!isLocale(locale)) notFound()
   return seoMetadata(locale,
-    locale === 'fr' ? 'Développeur backend & IA générative | Clément Ozor' : 'Backend & GenAI Software Engineer | Clément Ozor',
+    locale === 'fr' ? 'Développeur backend, full stack & IA générative | Clément Ozor' : 'Backend / Full Stack / GenAI Software Engineer | Clément Ozor',
     locale === 'fr'
-      ? 'Développeur backend chez Thales, je crée des projets RAG et des agents IA autonomes. Disponible pour des missions courtes en backend ou GenAI.'
-      : 'Backend engineer at Thales, building RAG assistants and autonomous AI agents. Available for short backend or GenAI engagements.')
+      ? 'Développeur backend chez Thales, je crée des projets RAG et des agents IA autonomes. Recherche un poste permanent en backend, full stack ou GenAI à Québec, Canada.'
+      : 'Backend engineer at Thales, building RAG assistants and autonomous AI agents. Seeking a permanent backend, full-stack or GenAI position in Québec City, Canada.')
 }
 
 export default async function Home({ params }: Props) {

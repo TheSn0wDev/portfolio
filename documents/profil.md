@@ -8,9 +8,9 @@ Son parcours comprend du développement backend, des systèmes distribués, de l
 
 Clément développe également LevelPilot avec un collègue chargé du frontend. Il prend en charge le backend de cette plateforme SaaS d’analyse et d’amélioration de jeux Roblox assistée par IA : intégrations Roblox et GitHub, collecte analytics et orchestration d’agents asynchrones. Le niveau d’autonomie est configurable par l’utilisateur, jusqu’à un fonctionnement 100 % autonome avec PR et rollback automatiques. Le projet est en cours de développement.
 
-## Mission recherchée
+## Poste recherché
 
-Clément est disponible pour discuter de missions courtes en développement backend et/ou en IA générative, via portage salarial. Il souhaite contribuer à un produit qui peut déjà utiliser l’IA ou souhaiter l’intégrer, selon les besoins de l’équipe. Il est ouvert au présentiel en Île-de-France, au travail hybride et au télétravail intégral.
+Clément recherche un poste permanent (CDI) en développement backend, full stack ou en IA générative à Québec, Canada. Il souhaite contribuer à un produit qui peut déjà utiliser l’IA ou souhaiter l’intégrer, selon les besoins de l’équipe.
 
 ## Centres d'intérêt
 
