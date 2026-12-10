@@ -1,4 +1,7 @@
 {
+  "Utilisation quotidienne de Kubernetes pour l’exploitation et le développement de services conteneurisés.": "Daily use of Kubernetes to operate and develop containerized services.",
+  "Familiarisation avec Helmfile et la gestion déclarative des déploiements.": "Familiarity with Helmfile and declarative deployment management.",
+  "MCP (principes fondamentaux)": "MCP (fundamentals)",
   "Recherche un poste permanent à Québec": "Seeking a permanent position in Québec City",
   "Un projet backend, full stack ou GenAI Engineering ? ": "Have a backend, full-stack or GenAI engineering project? ",
   "Parlons-en.": "Let’s talk.",
@@ -17,8 +20,8 @@
   "Des systèmes logiciels exigeants, du prototype à la production.": "Building demanding software systems, from prototype to production.",
   "Des premiers projets web bénévoles à la coordination d’équipe, puis à la robotique et au backend de plateformes distribuées.": "From my first volunteer web projects to team leadership, robotics and backend services for distributed platforms.",
   "Octobre 2025 → Aujourd’hui": "October 2025 → Present",
-  "Conception et implémentation d’une passerelle d’interopérabilité entre les protocoles OTAN JDSS et MIM.": "Designed and implemented an interoperability gateway between NATO JDSS and MIM protocols.",
-  "Développement et maintenance de services backend en Go au sein de la Combat Digital Platform.": "Developed and maintained Go backend services within the Combat Digital Platform.",
+  "Conception et implémentation d’une passerelle d’interopérabilité entre protocoles OTAN JDSS et MIM.": "Designed and implemented an interoperability gateway between NATO JDSS and MIM protocols.",
+  "Développement et maintenance de services backend en Go au sein de la plateforme Combat Digital Platform.": "Developed and maintained Go backend services within the Combat Digital Platform.",
   "Développement de composants d’intégration pour des systèmes distribués à fortes contraintes d’interopérabilité.": "Built integration components for distributed systems with demanding interoperability requirements.",
   "Participation à la conception technique, aux revues de code, tests et processus d’intégration continue.": "Contributed to technical design, code reviews, testing and continuous integration.",
   "Mars 2025 → Septembre 2025": "March 2025 → September 2025",

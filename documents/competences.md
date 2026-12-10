@@ -10,7 +10,7 @@ Les expériences chez Thales mentionnent également Java et l'interopérabilité
 
 ## Intelligence artificielle et GenAI
 
-LLM, prompt engineering, RAG (Retrieval-Augmented Generation), LangChain, LangGraph, agents IA et bases de données vectorielles.
+LLM, prompt engineering, RAG (Retrieval-Augmented Generation), LangChain, LangGraph, agents IA et bases de données vectorielles. Clément maîtrise les principes fondamentaux de MCP (Model Context Protocol).
 
 Clément confirme les fonctionnalités opérationnelles de Personal RAG, intégré au portfolio et à MMA Scan. Le projet utilise FastAPI, ChromaDB, OpenAI, l'indexation incrémentale par SHA-256, la recherche sémantique et hybride, le reranking, la génération avec citations et la traçabilité des sources.
 
@@ -26,7 +26,7 @@ PostgreSQL, MongoDB et Redis.
 
 ## Cloud et DevOps
 
-Docker, Git et CI/CD. Kubernetes est utilisé chez Thales sur la Combat Digital Platform pour déboguer et tester l’environnement Azure. AWS a été étudié en cours à l’Université Laval. Clément suit actuellement une formation sur GCP. Azure est utilisé dans cet environnement de test et de débogage chez Thales. Les expériences et projets mentionnent GitLab CI et GitHub Actions.
+Docker, Git et CI/CD. Kubernetes est utilisé quotidiennement chez Thales sur la Combat Digital Platform pour l’exploitation et le développement de services conteneurisés, notamment pour déboguer et tester l’environnement Azure. Clément se familiarise avec Helmfile et la gestion déclarative des déploiements. AWS a été étudié en cours à l’Université Laval. Clément suit actuellement une formation sur GCP. Azure est utilisé dans cet environnement de test et de débogage chez Thales. Les expériences et projets mentionnent GitLab CI et GitHub Actions.
 
 ## Ingénierie logicielle
 

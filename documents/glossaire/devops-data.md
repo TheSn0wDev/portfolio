@@ -26,7 +26,7 @@ Docker fournit des outils pour créer et exécuter des conteneurs. Un conteneur 
 
 ## Kubernetes
 
-Kubernetes est une plateforme d'orchestration de conteneurs qui organise leur déploiement, leur fonctionnement et leur mise à l'échelle. Clément utilise Kubernetes chez Thales sur la Combat Digital Platform pour déboguer et tester l’environnement Azure. Aucun niveau de maîtrise chiffré n’est précisé.
+Kubernetes est une plateforme d'orchestration de conteneurs qui organise leur déploiement, leur fonctionnement et leur mise à l'échelle. Clément utilise quotidiennement Kubernetes chez Thales sur la Combat Digital Platform pour l’exploitation et le développement de services conteneurisés, notamment pour déboguer et tester l’environnement Azure. Il se familiarise avec Helmfile et la gestion déclarative des déploiements. Aucun niveau de maîtrise chiffré n’est précisé.
 
 ## Cloud, AWS, Azure et GCP
 

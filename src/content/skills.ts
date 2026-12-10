@@ -11,7 +11,7 @@ export const skillGroups: SkillGroup[] = [
     title: 'GenAI',
     variant: 'dark',
     chipVariant: 'dark',
-    chips: ['LLM', 'Prompt Engineering', 'RAG', 'LangChain', 'LangGraph', 'Agents IA', 'ChromaDB', 'Recherche hybride', 'Reranking'],
+    chips: ['LLM', 'Prompt Engineering', 'RAG', 'MCP (principes fondamentaux)', 'LangChain', 'LangGraph', 'Agents IA', 'ChromaDB', 'Recherche hybride', 'Reranking'],
   },
   {
     title: 'Backend',

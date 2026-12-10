@@ -15,12 +15,14 @@ export const experiences: Experience[] = [
     location: 'Gennevilliers',
     period: 'Octobre 2025 → Aujourd’hui',
     bullets: [
-      'Conception et implémentation d’une passerelle d’interopérabilité entre les protocoles OTAN JDSS et MIM.',
-      'Développement et maintenance de services backend en Go au sein de la Combat Digital Platform.',
+      'Développement et maintenance de services backend en Go au sein de la plateforme Combat Digital Platform.',
+      'Conception et implémentation d’une passerelle d’interopérabilité entre protocoles OTAN JDSS et MIM.',
       'Développement de composants d’intégration pour des systèmes distribués à fortes contraintes d’interopérabilité.',
       'Participation à la conception technique, aux revues de code, tests et processus d’intégration continue.',
+      'Utilisation quotidienne de Kubernetes pour l’exploitation et le développement de services conteneurisés.',
+      'Familiarisation avec Helmfile et la gestion déclarative des déploiements.',
     ],
-    stack: ['Go', 'Java', 'Python', 'Docker', 'GitLab CI', 'PostgreSQL'],
+    stack: ['Go', 'Docker', 'Kubernetes', 'Helmfile', 'GitLab CI', 'PostgreSQL'],
   },
   {
     title: 'Robotics Software Engineer',

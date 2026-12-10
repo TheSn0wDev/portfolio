@@ -12,9 +12,9 @@ Ses travaux comprennent :
 - Le développement de composants d'intégration pour des systèmes distribués à fortes contraintes d'interopérabilité.
 - La participation à la conception technique, aux revues de code, aux tests et aux processus d'intégration continue.
 
-Clément précise intervenir principalement sur les périmètres Combat, TEWA, BSO et JDSS de la CDP. Il utilise Kubernetes pour déboguer et tester l’environnement Azure. Les intitulés développés de TEWA et BSO et le détail des composants internes ne sont pas précisés.
+Clément précise intervenir principalement sur les périmètres Combat, TEWA, BSO et JDSS de la CDP. Il utilise quotidiennement Kubernetes pour l’exploitation et le développement de services conteneurisés, notamment pour déboguer et tester l’environnement Azure. Il se familiarise avec Helmfile et la gestion déclarative des déploiements. Les intitulés développés de TEWA et BSO et le détail des composants internes ne sont pas précisés.
 
-Stack : Go, Java, Python, Docker, Kubernetes, Azure, GitLab CI et PostgreSQL.
+Stack : Go, Docker, Kubernetes, Helmfile, GitLab CI et PostgreSQL.
 
 ## Robotics Software Engineer - Thales, Gennevilliers
 
